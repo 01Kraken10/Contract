@@ -1,0 +1,2134 @@
+fileFormatVersion: 2
+guid: d6fe7ca2f0e26064c851e85c5348d27d
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 0
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: PikPng.com_whatsapp-symbol-png_962921_0
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 574
+        width: 59
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 383f6e293c3cbf844b5fa595955dbb92
+      internalID: 404448761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PikPng.com_whatsapp-symbol-png_962921_1
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 574
+        width: 59
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: acc3e83e6acdf7b4282af0a361657880
+      internalID: -1967718392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PikPng.com_whatsapp-symbol-png_962921_2
+      rect:
+        serializedVersion: 2
+        x: 171
+        y: 574
+        width: 59
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3f9b2562357d38d459ad07e64930f982
+      internalID: -893307719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PikPng.com_whatsapp-symbol-png_962921_3
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 574
+        width: 59
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f478a99a735522d40a00c0deb914a501
+      internalID: 263763503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PikPng.com_whatsapp-symbol-png_962921_4
+      rect:
+        serializedVersion: 2
+        x: 338
+        y: 574
+        width: 59
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: de5766befa7caa143965831d88edff88
+      internalID: 1276974673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PikPng.com_whatsapp-symbol-png_962921_5
+      rect:
+        serializedVersion: 2
+        x: 422
+        y: 574
+        width: 59
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: df9dbe5446abbd34694a3192a70f6528
+      internalID: -471519175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PikPng.com_whatsapp-symbol-png_962921_6
+      rect:
+        serializedVersion: 2
+        x: 505
+        y: 575
+        width: 59
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4decee9cb6f3b80439b9d6d2b44dbfe2
+      internalID: 143530875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PikPng.com_whatsapp-symbol-png_962921_7
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 575
+        width: 59
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 22d1536990742c04bb6db7d56cf50864
+      internalID: -665080070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PikPng.com_whatsapp-symbol-png_962921_8
+      rect:
+        serializedVersion: 2
+        x: 670
+        y: 575
+        width: 62
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 19b25d961c34df0409ee0c3812046a1d
+      internalID: -110683155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PikPng.com_whatsapp-symbol-png_962921_9
+      rect:
+        serializedVersion: 2
+        x: 755
+        y: 574
+        width: 59
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 918f35399c53c1d429ec6e23689e6bfb
+      internalID: 1497026864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PikPng.com_whatsapp-symbol-png_962921_10
+      rect:
+        serializedVersion: 2
+        x: 838
+        y: 574
+        width: 59
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 95c3b0c554d49f4439213852410f7847
+      internalID: 407889699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PikPng.com_whatsapp-symbol-png_962921_11
+      rect:
+        serializedVersion: 2
+        x: 922
+        y: 575
+        width: 59
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a72bae8d1b4c9044f9897f37b7dd8a77
+      internalID: 663101987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PikPng.com_whatsapp-symbol-png_962921_12
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 479
+        width: 59
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fa40543f0296d3e42a8df092b3d765b2
+      internalID: 1979807034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PikPng.com_whatsapp-symbol-png_962921_13
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 479
+        width: 59
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 604755160784fc44c965d96e9c127bb4
+      internalID: 1316612795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PikPng.com_whatsapp-symbol-png_962921_14
+      rect:
+        serializedVersion: 2
+        x: 171
+        y: 479
+        width: 62
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 805f681024ac3a04aa3523e930c5fc96
+      internalID: 1171585515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PikPng.com_whatsapp-symbol-png_962921_15
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 479
+        width: 59
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ad517b680d1018240a027af84cdc4d51
+      internalID: -1979234570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PikPng.com_whatsapp-symbol-png_962921_16
+      rect:
+        serializedVersion: 2
+        x: 338
+        y: 479
+        width: 59
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 040ee86568b3aaf4389dc2128ac3c9d3
+      internalID: 432338945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PikPng.com_whatsapp-symbol-png_962921_17
+      rect:
+        serializedVersion: 2
+        x: 422
+        y: 479
+        width: 59
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 127e11d88e0fb054d9e384094d6b6390
+      internalID: 1079678648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PikPng.com_whatsapp-symbol-png_962921_18
+      rect:
+        serializedVersion: 2
+        x: 505
+        y: 477
+        width: 59
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7654191b0a6d04b45a6ee8ceec0c96c8
+      internalID: 543214332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PikPng.com_whatsapp-symbol-png_962921_19
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 477
+        width: 59
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 02fa4ac945cefeb4fadcb9aa361843bc
+      internalID: -431747924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PikPng.com_whatsapp-symbol-png_962921_20
+      rect:
+        serializedVersion: 2
+        x: 671
+        y: 477
+        width: 60
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d18f9e4503274294f987cac3232b094e
+      internalID: -1201088496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PikPng.com_whatsapp-symbol-png_962921_21
+      rect:
+        serializedVersion: 2
+        x: 755
+        y: 478
+        width: 59
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d63e9088b27cc294da853a10e75c68be
+      internalID: -104162347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PikPng.com_whatsapp-symbol-png_962921_22
+      rect:
+        serializedVersion: 2
+        x: 838
+        y: 480
+        width: 59
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5c981b12ef210e840a220140b88dddd8
+      internalID: 2146114108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PikPng.com_whatsapp-symbol-png_962921_23
+      rect:
+        serializedVersion: 2
+        x: 922
+        y: 480
+        width: 59
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f23e6d9994de8364f883395edf1d166d
+      internalID: -702465228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PikPng.com_whatsapp-symbol-png_962921_24
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 385
+        width: 59
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9250bbaccb4acf14ca861ae78d7ce162
+      internalID: 510611645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PikPng.com_whatsapp-symbol-png_962921_25
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 384
+        width: 59
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e0ee3251c6f54234d8b20889646bedb3
+      internalID: -1014736427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PikPng.com_whatsapp-symbol-png_962921_26
+      rect:
+        serializedVersion: 2
+        x: 171
+        y: 384
+        width: 59
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ec5ee4e5e55ea48459868714aecc2cb0
+      internalID: 789598867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PikPng.com_whatsapp-symbol-png_962921_27
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 385
+        width: 59
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aeaca697504475a42a8dd54c210b3e87
+      internalID: 1325194071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PikPng.com_whatsapp-symbol-png_962921_28
+      rect:
+        serializedVersion: 2
+        x: 338
+        y: 381
+        width: 59
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 76a1a5ed363d7724d9611e46de93282f
+      internalID: -711517364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PikPng.com_whatsapp-symbol-png_962921_29
+      rect:
+        serializedVersion: 2
+        x: 422
+        y: 384
+        width: 59
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 45970c30c540b5443acd9b2bb6c79d4e
+      internalID: 1688247348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PikPng.com_whatsapp-symbol-png_962921_30
+      rect:
+        serializedVersion: 2
+        x: 505
+        y: 384
+        width: 59
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d689f20274f34cc4eb9ee241f2d5b286
+      internalID: -449083513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PikPng.com_whatsapp-symbol-png_962921_31
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 384
+        width: 59
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: de0ef4fc05fde514eaac706648662bee
+      internalID: -1028046293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PikPng.com_whatsapp-symbol-png_962921_32
+      rect:
+        serializedVersion: 2
+        x: 671
+        y: 384
+        width: 60
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0d0fd96d4a60f1c40aa7491df4eb7df2
+      internalID: -2092023173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PikPng.com_whatsapp-symbol-png_962921_33
+      rect:
+        serializedVersion: 2
+        x: 755
+        y: 384
+        width: 59
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c0b24e9a3f8d83c4cbddfbf095a25654
+      internalID: 62953674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PikPng.com_whatsapp-symbol-png_962921_34
+      rect:
+        serializedVersion: 2
+        x: 838
+        y: 384
+        width: 59
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f64470f23fe40b247b27bd0b45f7ba57
+      internalID: 579445039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PikPng.com_whatsapp-symbol-png_962921_35
+      rect:
+        serializedVersion: 2
+        x: 922
+        y: 384
+        width: 59
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 31a622efa3b3cb3489f22af919244125
+      internalID: -924177620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PikPng.com_whatsapp-symbol-png_962921_36
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 289
+        width: 59
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3cba80c2ae70787499ba1fc6554266be
+      internalID: 1261879589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PikPng.com_whatsapp-symbol-png_962921_37
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 289
+        width: 61
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 23c24fb0f15699745bbed18d1d6200f9
+      internalID: 151732357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PikPng.com_whatsapp-symbol-png_962921_38
+      rect:
+        serializedVersion: 2
+        x: 170
+        y: 289
+        width: 61
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 53836c3a16049ca4daaaa9b08c80a9fa
+      internalID: 469565905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PikPng.com_whatsapp-symbol-png_962921_39
+      rect:
+        serializedVersion: 2
+        x: 254
+        y: 286
+        width: 60
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 33e343dbbcbc5664cb1a1ba5c30c7f22
+      internalID: -1944407700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PikPng.com_whatsapp-symbol-png_962921_40
+      rect:
+        serializedVersion: 2
+        x: 338
+        y: 289
+        width: 59
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 95e1c7506471d594f88704180ef2d61f
+      internalID: -682443608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PikPng.com_whatsapp-symbol-png_962921_41
+      rect:
+        serializedVersion: 2
+        x: 422
+        y: 287
+        width: 59
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b761e163d1b2dad49ac6d64b2803c127
+      internalID: 754808181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PikPng.com_whatsapp-symbol-png_962921_42
+      rect:
+        serializedVersion: 2
+        x: 505
+        y: 289
+        width: 59
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6dcb26ebff95434478e9361418056700
+      internalID: -1047576029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PikPng.com_whatsapp-symbol-png_962921_43
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 289
+        width: 59
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4afab8e4efed23142a74ae7993df31b3
+      internalID: 1013589049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PikPng.com_whatsapp-symbol-png_962921_44
+      rect:
+        serializedVersion: 2
+        x: 671
+        y: 289
+        width: 60
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 42374a4a20ebbb844abede5cc7eeb46f
+      internalID: -675667122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PikPng.com_whatsapp-symbol-png_962921_45
+      rect:
+        serializedVersion: 2
+        x: 755
+        y: 289
+        width: 59
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1eeb21490dea15345b6fc44139daee68
+      internalID: 553315759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PikPng.com_whatsapp-symbol-png_962921_46
+      rect:
+        serializedVersion: 2
+        x: 838
+        y: 289
+        width: 59
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 71364bd554b614745b6d7e10ba95c0ee
+      internalID: -1447486100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PikPng.com_whatsapp-symbol-png_962921_47
+      rect:
+        serializedVersion: 2
+        x: 922
+        y: 289
+        width: 59
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 935b91fadeb6a894793bb4ddf66d2468
+      internalID: 145908124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PikPng.com_whatsapp-symbol-png_962921_48
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 194
+        width: 59
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 04c761e024930d5448531aa2223b012f
+      internalID: -1316369884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PikPng.com_whatsapp-symbol-png_962921_49
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 194
+        width: 59
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 103ba71f12d210c499345c63e38ee1b1
+      internalID: -731629217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PikPng.com_whatsapp-symbol-png_962921_50
+      rect:
+        serializedVersion: 2
+        x: 171
+        y: 194
+        width: 59
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 30977a7aac3cc1240ab496364f952c0e
+      internalID: -1300750367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PikPng.com_whatsapp-symbol-png_962921_51
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 195
+        width: 61
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 69725022a93903c4f9afd157e7c956b4
+      internalID: 657324369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PikPng.com_whatsapp-symbol-png_962921_52
+      rect:
+        serializedVersion: 2
+        x: 338
+        y: 194
+        width: 59
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a55e0e2a500377d4a8286cd03e42efd0
+      internalID: -1192421042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PikPng.com_whatsapp-symbol-png_962921_53
+      rect:
+        serializedVersion: 2
+        x: 422
+        y: 195
+        width: 59
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d085869c9c351e64a9cbd3687b5d4b9c
+      internalID: 892352517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PikPng.com_whatsapp-symbol-png_962921_54
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 194
+        width: 59
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b04e9757679b7a04b81013990368c104
+      internalID: -971000986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PikPng.com_whatsapp-symbol-png_962921_55
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 194
+        width: 61
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c13b24d5355c82446bca910b96c2cdc3
+      internalID: 1347320744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PikPng.com_whatsapp-symbol-png_962921_56
+      rect:
+        serializedVersion: 2
+        x: 671
+        y: 201
+        width: 12
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fbea527222f876b40a4a2e7b2dd14835
+      internalID: -1561378165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PikPng.com_whatsapp-symbol-png_962921_57
+      rect:
+        serializedVersion: 2
+        x: 686
+        y: 207
+        width: 19
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c3bc908173a693b46a68d78ae2688ac0
+      internalID: 1253176747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PikPng.com_whatsapp-symbol-png_962921_58
+      rect:
+        serializedVersion: 2
+        x: 707
+        y: 217
+        width: 24
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d5c277a999ff3a34eae8621ed9c40ae5
+      internalID: -636836437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PikPng.com_whatsapp-symbol-png_962921_59
+      rect:
+        serializedVersion: 2
+        x: 755
+        y: 194
+        width: 60
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 901c5bef194f0314dbecc7af8d293cbb
+      internalID: -521884723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PikPng.com_whatsapp-symbol-png_962921_60
+      rect:
+        serializedVersion: 2
+        x: 835
+        y: 194
+        width: 65
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ce07d26274739d040806efbcd0dc545b
+      internalID: -1915631874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PikPng.com_whatsapp-symbol-png_962921_61
+      rect:
+        serializedVersion: 2
+        x: 919
+        y: 194
+        width: 65
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f20e1fcd9ac5b1d4ebf76f2c27dfe048
+      internalID: 276768830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PikPng.com_whatsapp-symbol-png_962921_62
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 99
+        width: 66
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 608f23257f4900343aef372aaef3e6b1
+      internalID: -756099484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PikPng.com_whatsapp-symbol-png_962921_63
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 99
+        width: 59
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d213ca0744f026d46a206b7b9c08e0db
+      internalID: 99509386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PikPng.com_whatsapp-symbol-png_962921_64
+      rect:
+        serializedVersion: 2
+        x: 170
+        y: 99
+        width: 60
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0f0c067a6d9c8504d969e72a5200062d
+      internalID: 722009650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PikPng.com_whatsapp-symbol-png_962921_65
+      rect:
+        serializedVersion: 2
+        x: 254
+        y: 100
+        width: 61
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 91b673b09cc36e140bb0e1b925e5617d
+      internalID: 1501126254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PikPng.com_whatsapp-symbol-png_962921_66
+      rect:
+        serializedVersion: 2
+        x: 337
+        y: 100
+        width: 61
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d9441c2241b2e794181ea1a4c57aa91e
+      internalID: 318914996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PikPng.com_whatsapp-symbol-png_962921_67
+      rect:
+        serializedVersion: 2
+        x: 420
+        y: 100
+        width: 62
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f3c9c938537ce7a4fb5d3b2183ae420b
+      internalID: 874711301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PikPng.com_whatsapp-symbol-png_962921_68
+      rect:
+        serializedVersion: 2
+        x: 503
+        y: 100
+        width: 62
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5312611a80992f04cb54d29e2ab46f4b
+      internalID: -1124041689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PikPng.com_whatsapp-symbol-png_962921_69
+      rect:
+        serializedVersion: 2
+        x: 587
+        y: 100
+        width: 62
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eae414ac44fc44b4793ac2ab2a83eb98
+      internalID: -1079821829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PikPng.com_whatsapp-symbol-png_962921_70
+      rect:
+        serializedVersion: 2
+        x: 670
+        y: 100
+        width: 62
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ab2f174bcfb0ce6488ff2f718a2b5c50
+      internalID: -1217079794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PikPng.com_whatsapp-symbol-png_962921_71
+      rect:
+        serializedVersion: 2
+        x: 754
+        y: 97
+        width: 61
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0d87ca83ee033414398bd0e23b0dfc72
+      internalID: 1822893122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PikPng.com_whatsapp-symbol-png_962921_72
+      rect:
+        serializedVersion: 2
+        x: 837
+        y: 100
+        width: 61
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6edc351b86646cd47ae83d659a085888
+      internalID: -1050680644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PikPng.com_whatsapp-symbol-png_962921_73
+      rect:
+        serializedVersion: 2
+        x: 926
+        y: 102
+        width: 54
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9ef6a90537be2594f94b975c08647293
+      internalID: -555402563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PikPng.com_whatsapp-symbol-png_962921_74
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 4
+        width: 58
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 84a484316bc025541962c29d2a1b24fc
+      internalID: 1020436745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PikPng.com_whatsapp-symbol-png_962921_75
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 8
+        width: 59
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 97ce754d00d8c984b974af03ab190962
+      internalID: 601320072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PikPng.com_whatsapp-symbol-png_962921_76
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 4
+        width: 52
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a84f951e763c2b04d8916ff379231816
+      internalID: -595587413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PikPng.com_whatsapp-symbol-png_962921_77
+      rect:
+        serializedVersion: 2
+        x: 266
+        y: 5
+        width: 36
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 831238a2230735748bd97a1a213f9c49
+      internalID: -1816902528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PikPng.com_whatsapp-symbol-png_962921_78
+      rect:
+        serializedVersion: 2
+        x: 345
+        y: 5
+        width: 45
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6a555219180b7fc4584c7e95d37ad231
+      internalID: -1271568941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PikPng.com_whatsapp-symbol-png_962921_79
+      rect:
+        serializedVersion: 2
+        x: 431
+        y: 7
+        width: 46
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5383be7c1567b7c4a97f48fa7f58258f
+      internalID: 470420933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PikPng.com_whatsapp-symbol-png_962921_80
+      rect:
+        serializedVersion: 2
+        x: 508
+        y: 4
+        width: 56
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ba6037047451dae4792295ed794a2155
+      internalID: 1520597572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PikPng.com_whatsapp-symbol-png_962921_81
+      rect:
+        serializedVersion: 2
+        x: 584
+        y: 0
+        width: 67
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 31361e0089e535b48a67de49a9b52de7
+      internalID: -903061355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PikPng.com_whatsapp-symbol-png_962921_82
+      rect:
+        serializedVersion: 2
+        x: 683
+        y: 7
+        width: 34
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 55f29e4b25b6abf488f21ae9e8a78d8b
+      internalID: -1924016915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PikPng.com_whatsapp-symbol-png_962921_83
+      rect:
+        serializedVersion: 2
+        x: 765
+        y: 4
+        width: 36
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 866f676ed6d0149409a967aaf00ee97b
+      internalID: 689552050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PikPng.com_whatsapp-symbol-png_962921_84
+      rect:
+        serializedVersion: 2
+        x: 851
+        y: 4
+        width: 37
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 41413ae8000b13d458779ef941b43068
+      internalID: -808362135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PikPng.com_whatsapp-symbol-png_962921_85
+      rect:
+        serializedVersion: 2
+        x: 922
+        y: 17
+        width: 59
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 62e60047d8ddf4a4190a871ce3830c1c
+      internalID: -775871456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 0357d174f0327f747941e5df9c83a038
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      PikPng.com_whatsapp-symbol-png_962921_0: 404448761
+      PikPng.com_whatsapp-symbol-png_962921_1: -1967718392
+      PikPng.com_whatsapp-symbol-png_962921_10: 407889699
+      PikPng.com_whatsapp-symbol-png_962921_11: 663101987
+      PikPng.com_whatsapp-symbol-png_962921_12: 1979807034
+      PikPng.com_whatsapp-symbol-png_962921_13: 1316612795
+      PikPng.com_whatsapp-symbol-png_962921_14: 1171585515
+      PikPng.com_whatsapp-symbol-png_962921_15: -1979234570
+      PikPng.com_whatsapp-symbol-png_962921_16: 432338945
+      PikPng.com_whatsapp-symbol-png_962921_17: 1079678648
+      PikPng.com_whatsapp-symbol-png_962921_18: 543214332
+      PikPng.com_whatsapp-symbol-png_962921_19: -431747924
+      PikPng.com_whatsapp-symbol-png_962921_2: -893307719
+      PikPng.com_whatsapp-symbol-png_962921_20: -1201088496
+      PikPng.com_whatsapp-symbol-png_962921_21: -104162347
+      PikPng.com_whatsapp-symbol-png_962921_22: 2146114108
+      PikPng.com_whatsapp-symbol-png_962921_23: -702465228
+      PikPng.com_whatsapp-symbol-png_962921_24: 510611645
+      PikPng.com_whatsapp-symbol-png_962921_25: -1014736427
+      PikPng.com_whatsapp-symbol-png_962921_26: 789598867
+      PikPng.com_whatsapp-symbol-png_962921_27: 1325194071
+      PikPng.com_whatsapp-symbol-png_962921_28: -711517364
+      PikPng.com_whatsapp-symbol-png_962921_29: 1688247348
+      PikPng.com_whatsapp-symbol-png_962921_3: 263763503
+      PikPng.com_whatsapp-symbol-png_962921_30: -449083513
+      PikPng.com_whatsapp-symbol-png_962921_31: -1028046293
+      PikPng.com_whatsapp-symbol-png_962921_32: -2092023173
+      PikPng.com_whatsapp-symbol-png_962921_33: 62953674
+      PikPng.com_whatsapp-symbol-png_962921_34: 579445039
+      PikPng.com_whatsapp-symbol-png_962921_35: -924177620
+      PikPng.com_whatsapp-symbol-png_962921_36: 1261879589
+      PikPng.com_whatsapp-symbol-png_962921_37: 151732357
+      PikPng.com_whatsapp-symbol-png_962921_38: 469565905
+      PikPng.com_whatsapp-symbol-png_962921_39: -1944407700
+      PikPng.com_whatsapp-symbol-png_962921_4: 1276974673
+      PikPng.com_whatsapp-symbol-png_962921_40: -682443608
+      PikPng.com_whatsapp-symbol-png_962921_41: 754808181
+      PikPng.com_whatsapp-symbol-png_962921_42: -1047576029
+      PikPng.com_whatsapp-symbol-png_962921_43: 1013589049
+      PikPng.com_whatsapp-symbol-png_962921_44: -675667122
+      PikPng.com_whatsapp-symbol-png_962921_45: 553315759
+      PikPng.com_whatsapp-symbol-png_962921_46: -1447486100
+      PikPng.com_whatsapp-symbol-png_962921_47: 145908124
+      PikPng.com_whatsapp-symbol-png_962921_48: -1316369884
+      PikPng.com_whatsapp-symbol-png_962921_49: -731629217
+      PikPng.com_whatsapp-symbol-png_962921_5: -471519175
+      PikPng.com_whatsapp-symbol-png_962921_50: -1300750367
+      PikPng.com_whatsapp-symbol-png_962921_51: 657324369
+      PikPng.com_whatsapp-symbol-png_962921_52: -1192421042
+      PikPng.com_whatsapp-symbol-png_962921_53: 892352517
+      PikPng.com_whatsapp-symbol-png_962921_54: -971000986
+      PikPng.com_whatsapp-symbol-png_962921_55: 1347320744
+      PikPng.com_whatsapp-symbol-png_962921_56: -1561378165
+      PikPng.com_whatsapp-symbol-png_962921_57: 1253176747
+      PikPng.com_whatsapp-symbol-png_962921_58: -636836437
+      PikPng.com_whatsapp-symbol-png_962921_59: -521884723
+      PikPng.com_whatsapp-symbol-png_962921_6: 143530875
+      PikPng.com_whatsapp-symbol-png_962921_60: -1915631874
+      PikPng.com_whatsapp-symbol-png_962921_61: 276768830
+      PikPng.com_whatsapp-symbol-png_962921_62: -756099484
+      PikPng.com_whatsapp-symbol-png_962921_63: 99509386
+      PikPng.com_whatsapp-symbol-png_962921_64: 722009650
+      PikPng.com_whatsapp-symbol-png_962921_65: 1501126254
+      PikPng.com_whatsapp-symbol-png_962921_66: 318914996
+      PikPng.com_whatsapp-symbol-png_962921_67: 874711301
+      PikPng.com_whatsapp-symbol-png_962921_68: -1124041689
+      PikPng.com_whatsapp-symbol-png_962921_69: -1079821829
+      PikPng.com_whatsapp-symbol-png_962921_7: -665080070
+      PikPng.com_whatsapp-symbol-png_962921_70: -1217079794
+      PikPng.com_whatsapp-symbol-png_962921_71: 1822893122
+      PikPng.com_whatsapp-symbol-png_962921_72: -1050680644
+      PikPng.com_whatsapp-symbol-png_962921_73: -555402563
+      PikPng.com_whatsapp-symbol-png_962921_74: 1020436745
+      PikPng.com_whatsapp-symbol-png_962921_75: 601320072
+      PikPng.com_whatsapp-symbol-png_962921_76: -595587413
+      PikPng.com_whatsapp-symbol-png_962921_77: -1816902528
+      PikPng.com_whatsapp-symbol-png_962921_78: -1271568941
+      PikPng.com_whatsapp-symbol-png_962921_79: 470420933
+      PikPng.com_whatsapp-symbol-png_962921_8: -110683155
+      PikPng.com_whatsapp-symbol-png_962921_80: 1520597572
+      PikPng.com_whatsapp-symbol-png_962921_81: -903061355
+      PikPng.com_whatsapp-symbol-png_962921_82: -1924016915
+      PikPng.com_whatsapp-symbol-png_962921_83: 689552050
+      PikPng.com_whatsapp-symbol-png_962921_84: -808362135
+      PikPng.com_whatsapp-symbol-png_962921_85: -775871456
+      PikPng.com_whatsapp-symbol-png_962921_9: 1497026864
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
